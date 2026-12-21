@@ -1,0 +1,17 @@
+{
+  "dataset_rows": 10000,
+  "failure_count": 339,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "test_failures": 68,
+  "selected_model": "Random forest",
+  "selected_test_metrics": {
+    "Accuracy": 0.9795,
+    "Precision": 0.7454545454545455,
+    "Recall": 0.6029411764705882,
+    "F1": 0.6666666666666666,
+    "Average precision": 0.7127236626589655,
+    "ROC AUC": 0.9642819084155402
+  },
+  "random_seed": 42
+}

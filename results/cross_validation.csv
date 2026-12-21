@@ -1,0 +1,5 @@
+Model,CV precision,CV recall,CV f1,CV average_precision,CV F1 std
+Random forest,0.711403,0.531650,0.607487,0.706718,0.045080
+Decision tree,0.316986,0.878316,0.465337,0.623512,0.020897
+Logistic regression,0.137368,0.804444,0.234570,0.440897,0.010027
+Majority baseline,0.000000,0.000000,0.000000,0.033875,0.000000
